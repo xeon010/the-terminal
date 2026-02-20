@@ -1,0 +1,6 @@
+@the_terminal_HostAddress = http://localhost:5106
+
+GET {{the_terminal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
